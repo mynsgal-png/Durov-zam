@@ -34,7 +34,7 @@ BOT_TOKEN = (
     or os.getenv("TOKEN")
 )
 GEMINI_API_KEY = os.getenv("GEMINI_API_KEY") or os.getenv("GOOGLE_API_KEY") or ""
-GEMINI_MODEL = os.getenv("GEMINI_MODEL", "gemini-2.5-flash")
+GEMINI_MODEL = os.getenv("GEMINI_MODEL", "gemini-3.5-flash-lite")
 ADMIN_ID = 6617369146
 VOICE_NAME = "ru-RU-DmitryNeural"  # Можно поменять на ru-RU-SvetlanaNeural
 
@@ -49,7 +49,7 @@ BOT_ID = 0
 BOT_USERNAME = ""
 
 chat_history: dict[int, deque] = {}
-last_spontaneous_ts: dict[int, float] = {}
+last_spontaneous_ts: dict[int, float] = {} 
 game_cooldown: dict[tuple[int, int], float] = {}
 
 DEFAULT_KNOWLEDGE = (
